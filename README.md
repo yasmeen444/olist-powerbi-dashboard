@@ -3,8 +3,8 @@
 Interactive 2-page Power BI dashboard analyzing Brazilian e-commerce orders (2016–2018).
 
 ## Dashboard Preview
-![Executive Summary](screenshots/01-Executive Summary.png)
-![Delivery & Payments](screenshots/02-Delivery & Payments.png)
+![Executive Summary](screenshots/01-Executive-Summary.png)
+![Delivery & Payments](screenshots/02-Delivery&Payments.png)
 
 [Download full dashboard (PDF)](Olist_Sales_Dashboard.pdf)
 
